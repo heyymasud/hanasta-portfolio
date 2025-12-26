@@ -6,7 +6,7 @@ import { Footer } from "@/components/sections/Footer";
 
 export default function Home() {
   return (
-    <main className="min-h-screen selection:bg-cyan-500/30 selection:text-cyan-200">
+    <main id="main-content" className="min-h-screen selection:bg-cyan-500/30 selection:text-cyan-200">
       <Hero />
       <About />
       <Products />
