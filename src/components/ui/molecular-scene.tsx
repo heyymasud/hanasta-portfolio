@@ -1,7 +1,7 @@
 "use client";
 
 import { Canvas, useFrame } from "@react-three/fiber";
-import { useGLTF, OrbitControls, Float} from "@react-three/drei";
+import { useGLTF, OrbitControls, Float } from "@react-three/drei";
 import { Suspense, useRef } from "react";
 import * as THREE from "three";
 
@@ -55,4 +55,4 @@ export function MolecularScene() {
 }
 
 // Preload the model
-useGLTF.preload("/molecular_render_looping_fbx/scene-opt.gltf");
+useGLTF.preload("https://dl.dropboxusercontent.com/scl/fi/i0foi1davjyg6o5a20nnt/scene-opt.gltf?rlkey=7hfmo26c4gckvaglhwabdib54&st=un0ydalb");
