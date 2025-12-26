@@ -109,7 +109,7 @@ export function Footer() {
                                 <div className="h-0.5 w-8 bg-gradient-to-r from-cyan-500 to-transparent mt-2 group-hover/col:w-16 transition-all duration-500" />
                             </div>
                             <ul className="space-y-4">
-                                {["Products", "Services", "Philosophy", "Careers"].map((item) => (
+                                {["About", "Philosophy", "Products", "Services", "Contact"].map((item) => (
                                     <li key={item}>
                                         <Link href={`#${item.toLowerCase()}`} className="text-gray-400 hover:text-cyan-400 transition-all flex items-center gap-2 group/link text-sm uppercase tracking-wider font-medium hover:translate-x-2">
                                             <span className="w-1.5 h-1.5 bg-cyan-500/50 rounded-full group-hover/link:bg-cyan-400 group-hover/link:shadow-[0_0_8px_rgba(6,182,212,0.8)] transition-all" />
@@ -128,12 +128,10 @@ export function Footer() {
                             </div>
                             <ul className="space-y-4">
                                 {[
-                                    { name: "Instagram", icon: Instagram },
-                                    { name: "LinkedIn", icon: Linkedin },
-                                    { name: "Twitter", icon: Twitter }
+                                    { name: "Instagram", icon: Instagram, href: "https://www.instagram.com/hanasta.digital" }
                                 ].map((item) => (
                                     <li key={item.name}>
-                                        <Link href="#" className="text-gray-400 hover:text-violet-400 transition-all flex items-center gap-2 group/link text-sm uppercase tracking-wider font-medium hover:translate-x-2">
+                                        <Link href={item.href} className="text-gray-400 hover:text-violet-400 transition-all flex items-center gap-2 group/link text-sm uppercase tracking-wider font-medium hover:translate-x-2">
                                             <span className="p-1 rounded bg-white/5 border border-white/10 group-hover/link:border-violet-500/50 group-hover/link:bg-violet-500/10 transition-colors">
                                                 <item.icon className="w-3.5 h-3.5" />
                                             </span>

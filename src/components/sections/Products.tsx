@@ -41,14 +41,22 @@ export function Products() {
         {
             id: "goyub",
             name: "GOYUB",
-            tagline: "The Future of Smart Living",
+            tagline: "Modern Housing Management System",
             category: "Smart Housing Ecosystem",
-            description: "Bukan sekadar aplikasi perumahan. Goyub adalah ekosistem pintar yang merevolusi cara pengelola, penghuni, dan vendor berinteraksi. Efisiensi total, transparansi mutlak. Platform ini mengintegrasikan pembayaran IPL, panic button, marketplace lokal, hingga sistem voting warga dalam satu genggaman.",
+            description: "Solusi manajemen perumahan cerdas yang mendigitalisasi seluruh proses administrasi lingkungan. Mulai dari pendataan warga yang akurat, pengurusan surat izin, hingga sistem pembayaran kas yang praktis. GOYUB juga menyediakan wadah aspirasi warga melalui fitur keluhan dan saran, serta menjamin keterbukaan informasi melalui statistik warga dan laporan transparansi keuangan yang real-time.",
             logo: "/assets/goYub-logo.webp",
             showcaseImage: "/assets/goYub-showcase.png",
             grad: "from-blue-600 to-cyan-400",
-            stats: ["100% Transparency", "Real-time Connect"],
-            features: ["IPL Payment System", "Panic Button Emergency", "Warga Marketplace", "Community Voting", "Visitor Management"]
+            stats: ["Digital Administration", "Financial Transparency", "Real-time Analytics"],
+            features: [
+                "Pendataan Warga Digital",
+                "Pengurusan Surat Izin",
+                "Pembayaran Kas",
+                "Sistem Keluhan & Saran",
+                "Statistik Data Warga",
+                "Transparansi Keuangan Real-time",
+                "Sistem Pemberitahuan Digital"
+            ]
         },
         {
             id: "ikhone",
